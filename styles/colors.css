@@ -1,0 +1,13 @@
+:root {
+  /* Header & Footer */
+  --color-primary: aquamarine;
+
+  /* Akzentfarbe (Hero-Bereich, Buttons, Hervorhebungen) */
+  --color-accent: #d9a441;
+
+  /* Fließtext-Farbe */
+  --color-text: #3e2c1c;
+
+  /* Content-Hintergrund*/
+  --color-background: #ffffff;
+}
