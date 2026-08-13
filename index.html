@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="./styles/style-home.css">
     <link rel="stylesheet" href="./styles/slider-a.css">
     <link rel="stylesheet" href="./styles/faq.css">
+    <link rel="stylesheet" href="./styles/contact.css">
 
 </head>
 
@@ -113,7 +114,7 @@
         </div>
     </section>
 
-    <section class="faq-section">
+    <section id="faq" class="faq-section">
         <div class="faq-header">
             <img src="./assets/icons/live_help.png" alt="Fragenzeichen">
             <h2>FAQ</h2>
@@ -160,6 +161,48 @@
             </div>
         </details>
 
+
+        <section class="contact-section">
+            <div id="kontakt" class="contact-header">
+                <img src="./assets/icons/person_pin.png" alt="Icon Person">
+                <h2>Kontaktformular</h2>
+            </div>
+
+            <p class="contact-subtitle">Hast du eine Frage oder eine Idee für eine Zusammenarbeit?<br>
+                Melde dich einfach ich würde mich freuen, von dir zu hören.</p>
+
+            <div class="contact-form">
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="name">Wie heißt du?</label>
+                        <input type="text" id="name">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Wie lautet deine E-Mail-Adresse?</label>
+                        <input type="email" id="email">
+                    </div>
+                </div>
+
+                <div class="input-group full-width">
+                    <label for="nachricht">Wie kann ich dir helfen?</label>
+                    <input type="text" id="nachricht">
+                </div>
+
+                <div class="privacy-row">
+                    <input type="checkbox" id="datenschutz">
+                    <label for="datenschutz">Ich habe die
+                        <a href="#">Datenschutzerklärung</a>
+                        gelesen und stimme der
+                        Verarbeitung meiner Daten wie beschrieben zu.</label>
+                </div>
+
+                <div class="button-wrapper">
+                    <span class="send-btn-mock">Senden</span>
+                </div>
+
+            </div>
+        </section>
 
 
 </body>
