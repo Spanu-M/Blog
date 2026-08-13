@@ -6,7 +6,6 @@
     margin-left: auto;
     margin-right: auto;
 
-
     background-image: url(../assets/img/background-landing.jpg);
     background-position: center;
     background-repeat: no-repeat;
@@ -16,8 +15,6 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
-
 }
 
 .header {
@@ -58,14 +55,12 @@
     text-decoration: none;
     padding: 8px 24px;
 
-    color: white;
+    color: var(--color-background);
     font-size: 1.5rem;
     font-weight: 600;
 
 
 }
-
-
 
 .nav-bar a:visited {
     color: var(--color-accent);
@@ -112,4 +107,3 @@
     color: var(--color-text);
 
 }
-
