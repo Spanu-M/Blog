@@ -18,8 +18,9 @@
 </head>
 
 <body>
-    <section class="landing-section">
-        <header class="header">
+
+    <header class="header">
+        <div class="header-container">
             <img src="./assets/icons/Blogicon.png" alt="Blog-Logo">
             <nav class="nav-bar">
                 <ul>
@@ -27,7 +28,7 @@
                         <a href="#highlights">Highlights</a>
                     </li>
                     <li>
-                        <a href="seite2.html">Mein Blog</a>
+                        <a href="unterseite.html">Mein Blog</a>
                     </li>
                     <li>
                         <a href="#faq">FAQ</a>
@@ -37,10 +38,16 @@
                     </li>
                 </ul>
             </nav>
+        </div>
+    </header>
 
-        </header>
+    <section class="landing-section">
+
+
 
     </section>
+
+
 
     <main class="highlights-content">
         <section id="highlights" class="content">
@@ -77,12 +84,16 @@
 
             <div class="slider_a_element element_one">
                 <img src="./assets/img/bild1_slider.jpg" alt="felsiger Strand">
-                <div class="blur-box">
-                    <h3>Sardiniens wilde Schönheit</h3>
-                    <p>Von puderweichen Stränden bis zu wilden Granitfelsen, die von türkisfarbenen Wellen umspült
-                        werden.</p>
-                </div>
+
+                <a href="unterseite.html" class="blur-box-link">
+                    <div class="blur-box">
+                        <h3>Sardiniens wilde Schönheit</h3>
+                        <p>Von puderweichen Stränden bis zu wilden Granitfelsen, die von türkisfarbenen Wellen umspült
+                            werden.</p>
+                    </div>
+                </a>
             </div>
+
 
 
             <div class="slider_a_element element_two">
@@ -160,49 +171,81 @@
                     Flexibilität.</p>
             </div>
         </details>
+    </section>
 
+    <section class="contact-section">
+        <div id="kontakt" class="contact-header">
+            <img src="./assets/icons/person_pin.png" alt="Icon Person">
+            <h2>Kontaktformular</h2>
+        </div>
 
-        <section class="contact-section">
-            <div id="kontakt" class="contact-header">
-                <img src="./assets/icons/person_pin.png" alt="Icon Person">
-                <h2>Kontaktformular</h2>
+        <p class="contact-subtitle">Hast du eine Frage oder eine Idee für eine Zusammenarbeit?<br>
+            Melde dich einfach ich würde mich freuen, von dir zu hören.</p>
+
+        <div class="contact-form">
+
+            <div class="form-row">
+                <div class="input-group">
+                    <label for="name">Wie heißt du?</label>
+                    <input type="text" id="name">
+                </div>
+                <div class="input-group">
+                    <label for="email">Wie lautet deine E-Mail-Adresse?</label>
+                    <input type="email" id="email">
+                </div>
             </div>
 
-            <p class="contact-subtitle">Hast du eine Frage oder eine Idee für eine Zusammenarbeit?<br>
-                Melde dich einfach ich würde mich freuen, von dir zu hören.</p>
-
-            <div class="contact-form">
-
-                <div class="form-row">
-                    <div class="input-group">
-                        <label for="name">Wie heißt du?</label>
-                        <input type="text" id="name">
-                    </div>
-                    <div class="input-group">
-                        <label for="email">Wie lautet deine E-Mail-Adresse?</label>
-                        <input type="email" id="email">
-                    </div>
-                </div>
-
-                <div class="input-group full-width">
-                    <label for="nachricht">Wie kann ich dir helfen?</label>
-                    <input type="text" id="nachricht">
-                </div>
-
-                <div class="privacy-row">
-                    <input type="checkbox" id="datenschutz">
-                    <label for="datenschutz">Ich habe die
-                        <a href="#">Datenschutzerklärung</a>
-                        gelesen und stimme der
-                        Verarbeitung meiner Daten wie beschrieben zu.</label>
-                </div>
-
-                <div class="button-wrapper">
-                    <span class="send-btn-mock">Senden</span>
-                </div>
-
+            <div class="input-group full-width">
+                <label for="nachricht">Wie kann ich dir helfen?</label>
+                <input type="text" id="nachricht">
             </div>
-        </section>
+
+            <div class="privacy-row">
+                <input type="checkbox" id="datenschutz">
+                <label for="datenschutz">Ich habe die
+                    <a href="#">Datenschutzerklärung</a>
+                    gelesen und stimme der
+                    Verarbeitung meiner Daten wie beschrieben zu.</label>
+            </div>
+
+            <div class="button-wrapper">
+                <span class="send-btn-mock">Senden</span>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-left">
+                <span class="copyright">&copy; Der Reiseblog 2026</span>
+                <nav class="footer-nav">
+                    <a href="#">Impressum</a>
+                    <a href="#">Cookie-Einstellungen</a>
+                </nav>
+            </div>
+
+            <div class="footer-right">
+
+                <a href="https://tiktok.com" target="_blank">
+                    <img class="footer-icon" src="./assets/icons/Tiktok_icon 1.png" alt="Icon-TikTok">
+                </a>
+                <a href="https://youtube.com" target="_blank">
+                    <img class="footer-icon-youtube" src="./assets/icons/youtube.png" alt="Icon-YouTube">
+                </a>
+                <a href="https://facebook.com" target="_blank">
+                    <img class="footer-icon" src="./assets/icons/facebook.png" alt="Icon-Facebook">
+                </a>
+                <a href="https://instagram.com" target="_blank">
+                    <img class="footer-icon" src="./assets/icons/Instagram_logo_2016 1.png" alt="Icon-Instagram">
+                </a>
+            </div>
+
+
+        </div>
+    </footer>
+
 
 
 </body>
