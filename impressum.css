@@ -1,0 +1,47 @@
+.impressum-content {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 160px 20px 80px 20px;
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+.impressum-content h1 {
+    font-size: 52px;
+    font-weight: 600;
+    color: var(--color-primary);
+    padding-bottom: 32px;
+}
+
+.impressum-content h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--color-primary);
+    padding-top: 48px;
+    padding-bottom: 16px;
+}
+
+.impressum-content h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-text);
+    padding-top: 32px;
+    padding-bottom: 12px;
+}
+
+.impressum-content p {
+    font-size: 18px;
+    color: var(--color-text);
+    max-width: 65ch;
+    padding-bottom: 16px;
+}
+
+.impressum-content a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.impressum-content a:hover {
+    text-decoration: underline;
+}
