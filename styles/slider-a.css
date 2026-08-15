@@ -100,6 +100,12 @@
 
 }
 
+.blur-box-link {
+    text-decoration: none; 
+    color: inherit;        
+    display: block;        
+}
+
 .slider-dots {
     position: absolute;
     bottom: 30px;
