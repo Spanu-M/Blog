@@ -8,6 +8,9 @@
   /* Fließtext-Farbe */
   --color-text: #3e2c1c;
 
-  /* Content-Hintergrund*/
+  /* Content-Hintergrund */
   --color-background: #ffffff;
+
+  /* Autorenbox- und Protipps-Hintergrundfarbe */
+  --color-author-protipps: #e6faf3; /* sehr helles, leicht gedämpftes Mint */
 }
