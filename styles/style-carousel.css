@@ -49,6 +49,7 @@
 }
 
 .main-container {
+  /* Ganze Content-Seite */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -61,19 +62,32 @@
   padding-top: 80px; /* Innenpadding laut Figma */
 }
 
-.content-section > h3 {
-  color: var(--color-primary);
-  font-size: 40px;
+.text {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
 }
 
-.content-section > h2 {
-  color: var(--color-text);
+.content-section h2 {
+  color: var(--color-accent);
   font-family: Work-Sans;
   font-size: 64px;
 }
 
-.content-text {
+.content-section h3 {
+  color: var(--color-primary);
+  font-size: 40px;
+}
+
+.content-section h4 {
+  font-family: Work-Sans;
+  font-size: 18px;
+}
+
+.headline-row-content-text {
   font-size: 32px;
+  color: var(--color-text);
 }
 
 .headline-row {
@@ -82,14 +96,55 @@
   justify-content: space-between;
 }
 
+.headline-row-headline-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.headline-row-icons {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  font-size: 16px;
+}
+
+.headline-row-icons-elements {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+
+.headline-row-icons-elements svg {
+  color: var(--color-primary);
+}
+
 .author-info {
   width: 272px;
   border-radius: 30px;
   padding: 16px;
   display: flex;
+  align-items: center;
   flex-direction: column;
+  flex-shrink: 0; /* damit die Box nicht dynamisch in der Breite schrumpft  */
   gap: 16px;
   background-color: var(--color-author-protipps);
   font-size: 16px;
+  color: var(--color-text);
   /* KEINE height hier! */
+}
+
+.author-image {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover; /* nochmal in Kevins Videos checken  */
+  object-position: 70% 25%; /* nochmal in Kevins Videos checken  */
+}
+
+.author-name-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
