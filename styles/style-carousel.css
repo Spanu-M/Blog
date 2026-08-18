@@ -53,6 +53,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
   gap: 88px;
   max-width: 1200px;
   margin-top: 128px; /* Höhe des Headers ausgleichen */
@@ -83,6 +84,11 @@
 .content-section h4 {
   font-family: Work-Sans;
   font-size: 18px;
+}
+
+.content-section h5 {
+  font-family: Work-Sans;
+  font-size: 32px;
 }
 
 .headline-row-content-text {
@@ -147,4 +153,54 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.content-section.carousel {
+  /* verstehen, wie das mit Elementen mit beiden Klassen ist  */
+  width: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  color: var(--color-text);
+}
+
+.carousel-slider {
+  display: flex;
+  flex-direction: row;
+  height: 440px;
+  width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.carousel-slider-element {
+  z-index: 1;
+  width: 260px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 16px;
+  position: relative;
+  /* https://smoothshadows.com/#djEsMSw1LDAuMjUsMjAsNSwtOSwjMDMwNzEyLCNmM2Y0ZjYsI2ZmZmZmZiwy */
+  box-shadow: -0px 0px 1px rgba(3, 7, 18, 0.05),
+    -1px 1px 3px rgba(3, 7, 18, 0.1), -3px 2px 7px rgba(3, 7, 18, 0.15),
+    -6px 3px 13px rgba(3, 7, 18, 0.2), -9px 5px 20px rgba(3, 7, 18, 0.25);
+
+  transform: perspective(500px) rotateY(12deg) translateX(-10px);
+  transform-origin: 50% 50%;
+  transition: all 200ms ease-in-out;
+}
+
+.carousel-slider-element:not(:first-child) {
+  margin-left: -50px;
+}
+
+.carousel-slider-element:hover {
+  z-index: 2;
+  transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.5)
+    scaleY(1.2);
+}
+
+.carousel-slider-element:hover ~ .carousel-slider-element {
+  transform: perspective(250px) rotateY(-20deg) translateX(20px);
 }
