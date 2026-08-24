@@ -205,3 +205,107 @@
 .carousel-slider-element:hover ~ .carousel-slider-element {
   transform: perspective(250px) rotateY(-20deg) translateX(20px);
 }
+
+.carousel-slider-subtext {
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.tips-section {
+  max-width: 1000px;
+  font-size: 24px;
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tips-list {
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.tips-outer {
+  position: relative; /* Bezugsrahmen fürs Badge (position: absolute) - sonst würde sich das Badge auf die ganze Seite statt auf diese Box beziehen */
+  width: 1130px;
+}
+
+.tips-box {
+  margin-top: 60px; /* Platz schaffen oben für das Badge */
+  margin-left: 50px; /* Platz schaffen links für das Badge */
+  width: 1100px; /* eventuell Restbreite automatisch berechnen lassen? DA fragen... */
+  background-color: var(--color-author-protipps);
+  font-size: 24px;
+  color: var(--color-text);
+  border-radius: 24px;
+  padding: 26px 16px 24px 16px; /* die Objektabstand-Werte: oben 26, rechts 16, unten 24, links 16 */
+}
+
+.pro-tipps-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 66px;
+  border-radius: 10px;
+  background-color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-accent);
+  transform: rotate(-13.67deg);
+  /* ... restliche Styles checken */
+
+  display: flex; /* NEU anders auskommentieren*/
+  align-items: center; /* NEU: zentriert Icon+Text vertikal anders auskommentieren*/
+  justify-content: center; /* NEU: zentriert Icon+Text horizontal in der Box anders auskommentieren */
+  gap: 8px; /* NEU: Abstand zwischen Icon und Text anders auskommentieren*/
+  padding: 0 12px; /* etwas Innenabstand, damit nichts am Rand klebt anders auskommentieren*/
+}
+
+.pro-tipps-badge svg {
+  display: block; /* entfernt das textartige Baseline-Verhalten von SVGs - anders auskommentieren */
+}
+
+.content-outro {
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.follow-me {
+  position: relative; /* Bezugsrahmen fürs absolut positionierten Pfeil */
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* zentriert Text + Button */
+  gap: 48px;
+  color: var(--color-text);
+  font-size: 24px;
+}
+
+.follow-me p {
+  text-align: center;
+}
+
+.arrow {
+  position: absolute;
+  top: 60px; /* Augenmaß */
+  left: 0;
+  transform: rotate(0deg); /* Drehwinkel */
+  color: var(--color-accent);
+}
+
+.share-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  gap: 10px;
+  font-weight: 600;
+  border-radius: 40px;
+  border: none;
+  box-shadow: none;
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+  font-size: 24px;
+}
