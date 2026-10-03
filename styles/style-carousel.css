@@ -167,6 +167,10 @@
 }
 
 .carousel-slider {
+  width: 500%;
+  height: 320px;
+  overflow: hidden;
+  transition: all 600ms ease-in-out;
   display: flex;
   flex-direction: row;
   height: 440px;
@@ -185,7 +189,7 @@
   /* https://smoothshadows.com/#djEsMSw1LDAuMjUsMjAsNSwtOSwjMDMwNzEyLCNmM2Y0ZjYsI2ZmZmZmZiwy */
   box-shadow:
     -0px 0px 1px rgba(3, 7, 18, 0.05),
-    -1px 1px 3px rgba(3, 7, 18, 0.1),
+    -1px 1px 3px rgba(171, 176, 189, 0.1),
     -3px 2px 7px rgba(3, 7, 18, 0.15),
     -6px 3px 13px rgba(3, 7, 18, 0.2),
     -9px 5px 20px rgba(3, 7, 18, 0.25);
@@ -212,6 +216,10 @@
 .carousel-slider-subtext {
   font-size: 24px;
   color: var(--color-text);
+}
+
+.carousel-radio-buttons {
+  display: none;
 }
 
 .tips-section {
@@ -366,4 +374,232 @@
 .footer-icon-youtube img {
   width: 32px;
   height: 44px;
+}
+
+/* MOBILE VERSION */
+@media (max-width: 768px) {
+  .nav-bar {
+    display: none;
+  }
+
+  .main-container {
+    width: 100%;
+    padding: 0 16px;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .headline-row {
+    flex-direction: column;
+  }
+
+  .content-section h2 {
+    font-size: 32px;
+  }
+
+  .content-section h3 {
+    font-size: 18px;
+  }
+
+  .headline-row-content-text {
+    font-size: 18px;
+  }
+
+  .text {
+    max-width: 100%;
+    gap: 24px;
+  }
+
+  .headline-row {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .headline-row-icons {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .author-info {
+    width: 100%;
+  }
+
+  /*.carousel-radio-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }*/
+
+  .content-section.carousel {
+    width: 100%;
+    gap: 24px;
+  }
+
+  .content-section.carousel h5 {
+    font-size: 18px;
+  }
+
+  .carousel-slider {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 0;
+
+    transition: all 600ms ease-in-out;
+  }
+
+  .carousel-slider-element {
+    width: calc(100% / 5);
+    height: 320px;
+    flex-shrink: 0;
+    transform: none;
+    border-radius: 16px;
+  }
+
+  .carousel-slider-element:not(:first-child) {
+    margin-left: 0;
+  }
+
+  .carousel-container input[value="one"]:checked ~ .carousel-slider {
+    transform: translateX(0);
+  }
+
+  .carousel-container input[value="two"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5));
+  }
+
+  .carousel-container input[value="three"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5 * 2));
+  }
+
+  .carousel-container input[value="four"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5 * 3));
+  }
+
+  .carousel-container input[value="five"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5 * 4));
+  }
+  .carousel-container {
+    position: relative;
+    width: 100%;
+    height: 320px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    overflow: hidden;
+  }
+  .carousel-container input {
+    z-index: 2;
+    margin-bottom: 12px;
+  }
+
+  .carousel-slider {
+    z-index: 1;
+
+    width: 500%;
+    height: 320px;
+
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 0;
+
+    transition: all 600ms ease-in-out;
+  }
+  .carousel-slider-subtext p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .tips-section p,
+  .tips-list {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .tips-outer {
+    width: 100%;
+  }
+
+  .tips-box {
+    width: 100%;
+    margin-left: 0;
+    padding: 32px 24px;
+    box-sizing: border-box;
+  }
+
+  .tips-box ol {
+    margin: 0;
+    padding-left: 24px;
+  }
+
+  .tips-box li {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .pro-tipps-badge {
+    width: 160px;
+    height: 52px;
+    font-size: 20px;
+  }
+
+  .pro-tipps-badge svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .content-outro p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-top: 32px;
+  }
+
+  .follow-me {
+    width: 100%;
+  }
+
+  .follow-me p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .footer-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 32px 16px;
+  }
+
+  .footer-left {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer-nav {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer-right {
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .footer {
+    height: auto;
+  }
 }
