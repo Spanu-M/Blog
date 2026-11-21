@@ -1,0 +1,605 @@
+.header {
+  width: 100%;
+  height: 128px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: row;
+  padding: 0px 146px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+
+  background-color: var(--color-primary);
+}
+
+.header > img {
+  width: 90px;
+}
+
+.nav-bar {
+  display: flex;
+}
+
+.nav-bar ul {
+  display: flex;
+  gap: 16px;
+  list-style-type: none;
+}
+
+.nav-bar a {
+  text-decoration: none;
+  padding: 8px 24px;
+
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.nav-bar a:visited {
+  color: var(--color-accent);
+}
+
+.nav-bar a:hover {
+  color: var(--color-primary);
+  background-color: var(--color-accent);
+
+  border-radius: 24px;
+}
+
+.main-container {
+  /* Ganze Content-Seite */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 88px;
+  max-width: 1200px;
+  margin-top: 128px; /* Höhe des Headers ausgleichen */
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 20px; /* falls du auf kleineren Screens noch etwas Innenabstand willst - comment löschen */
+  padding-top: 80px; /* Innenpadding laut Figma */
+}
+
+.text {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.content-section h2 {
+  color: var(--color-accent);
+  font-family: Work-Sans;
+  font-size: 64px;
+}
+
+.content-section h3 {
+  color: var(--color-primary);
+  font-size: 40px;
+}
+
+.content-section h4 {
+  font-family: Work-Sans;
+  font-size: 18px;
+}
+
+.content-section h5 {
+  font-family: Work-Sans;
+  font-size: 32px;
+}
+
+.headline-row-content-text {
+  font-size: 32px;
+  color: var(--color-text);
+}
+
+.headline-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.headline-row-headline-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.headline-row-icons {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  font-size: 16px;
+}
+
+.headline-row-icons-elements {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+
+.headline-row-icons-elements svg {
+  color: var(--color-primary);
+}
+
+.author-info {
+  width: 272px;
+  border-radius: 30px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  flex-shrink: 0; /* damit die Box nicht dynamisch in der Breite schrumpft  */
+  gap: 16px;
+  background-color: var(--color-author-protipps);
+  font-size: 16px;
+  color: var(--color-text);
+  /* KEINE height hier! */
+}
+
+.author-image {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover; /* nochmal in Kevins Videos checken  */
+  object-position: 70% 25%; /* nochmal in Kevins Videos checken  */
+}
+
+.author-name-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content-section.carousel {
+  /* verstehen, wie das mit Elementen mit beiden Klassen ist  */
+  width: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  color: var(--color-text);
+}
+
+.carousel-slider {
+  width: 500%;
+  height: 320px;
+  overflow: hidden;
+  transition: all 600ms ease-in-out;
+  display: flex;
+  flex-direction: row;
+  height: 440px;
+  width: max-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.carousel-slider-element {
+  z-index: 1;
+  width: 260px;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 16px;
+  position: relative;
+  /* https://smoothshadows.com/#djEsMSw1LDAuMjUsMjAsNSwtOSwjMDMwNzEyLCNmM2Y0ZjYsI2ZmZmZmZiwy */
+  box-shadow:
+    -0px 0px 1px rgba(3, 7, 18, 0.05),
+    -1px 1px 3px rgba(171, 176, 189, 0.1),
+    -3px 2px 7px rgba(3, 7, 18, 0.15),
+    -6px 3px 13px rgba(3, 7, 18, 0.2),
+    -9px 5px 20px rgba(3, 7, 18, 0.25);
+
+  transform: perspective(500px) rotateY(12deg) translateX(-10px);
+  transform-origin: 50% 50%;
+  transition: all 200ms ease-in-out;
+}
+
+.carousel-slider-element:not(:first-child) {
+  margin-left: -50px;
+}
+
+.carousel-slider-element:hover {
+  z-index: 2;
+  transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.5)
+    scaleY(1.2);
+}
+
+.carousel-slider-element:hover ~ .carousel-slider-element {
+  transform: perspective(250px) rotateY(-20deg) translateX(20px);
+}
+
+.carousel-slider-subtext {
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.carousel-radio-buttons {
+  display: none;
+}
+
+.tips-section {
+  max-width: 1000px;
+  font-size: 24px;
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tips-list {
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.tips-outer {
+  position: relative; /* Bezugsrahmen fürs Badge (position: absolute) - sonst würde sich das Badge auf die ganze Seite statt auf diese Box beziehen */
+  width: 1130px;
+}
+
+.tips-box {
+  margin-top: 60px; /* Platz schaffen oben für das Badge */
+  margin-left: 50px; /* Platz schaffen links für das Badge */
+  width: 1100px; /* eventuell Restbreite automatisch berechnen lassen? DA fragen... */
+  background-color: var(--color-author-protipps);
+  font-size: 24px;
+  color: var(--color-text);
+  border-radius: 24px;
+  padding: 26px 16px 24px 16px; /* die Objektabstand-Werte: oben 26, rechts 16, unten 24, links 16 */
+}
+
+.pro-tipps-badge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 66px;
+  border-radius: 10px;
+  background-color: var(--color-primary);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-accent);
+  transform: rotate(-13.67deg);
+  /* ... restliche Styles checken */
+
+  display: flex; /* NEU anders auskommentieren*/
+  align-items: center; /* NEU: zentriert Icon+Text vertikal anders auskommentieren*/
+  justify-content: center; /* NEU: zentriert Icon+Text horizontal in der Box anders auskommentieren */
+  gap: 8px; /* NEU: Abstand zwischen Icon und Text anders auskommentieren*/
+  padding: 0 12px; /* etwas Innenabstand, damit nichts am Rand klebt anders auskommentieren*/
+}
+
+.pro-tipps-badge svg {
+  display: block; /* entfernt das textartige Baseline-Verhalten von SVGs - anders auskommentieren */
+}
+
+.content-outro {
+  font-size: 24px;
+  color: var(--color-text);
+}
+
+.follow-me {
+  position: relative; /* Bezugsrahmen fürs absolut positionierten Pfeil */
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* zentriert Text + Button */
+  margin-bottom: 64px;
+  gap: 48px;
+  color: var(--color-text);
+  font-size: 24px;
+}
+
+.follow-me p {
+  text-align: center;
+}
+
+.arrow {
+  position: absolute;
+  top: 60px; /* Augenmaß */
+  left: 0;
+  transform: rotate(0deg); /* Drehwinkel */
+  color: var(--color-accent);
+}
+
+.share-button {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  gap: 10px;
+  font-weight: 600;
+  border-radius: 40px;
+  border: none;
+  box-shadow: none;
+  background-color: var(--color-primary);
+  color: var(--color-accent);
+  font-size: 24px;
+}
+
+.footer {
+  width: 100%;
+  height: 128px;
+  background-color: var(--color-primary);
+}
+
+.footer-container {
+  max-width: 1440px;
+  height: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 120px 0 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+  color: var(--color-background);
+  font-size: 18px;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 72px;
+}
+
+.footer-nav a {
+  color: var(--color-accent);
+  text-decoration: none;
+  font-family: "Work Sans";
+}
+
+.footer-right {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-icon-youtube img {
+  width: 32px;
+  height: 44px;
+}
+
+/* MOBILE VERSION */
+@media (max-width: 768px) {
+  .nav-bar {
+    display: none;
+  }
+
+  .main-container {
+    width: 100%;
+    padding: 0 16px;
+    align-items: stretch;
+    gap: 40px;
+  }
+
+  .headline-row {
+    flex-direction: column;
+  }
+
+  .content-section h2 {
+    font-size: 32px;
+  }
+
+  .content-section h3 {
+    font-size: 18px;
+  }
+
+  .headline-row-content-text {
+    font-size: 18px;
+  }
+
+  .text {
+    max-width: 100%;
+    gap: 24px;
+  }
+
+  .headline-row {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .headline-row-icons {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .author-info {
+    width: 100%;
+  }
+
+  /*.carousel-radio-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }*/
+
+  .content-section.carousel {
+    width: 100%;
+    gap: 24px;
+  }
+
+  .content-section.carousel h5 {
+    font-size: 18px;
+  }
+
+  .carousel-slider {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 0;
+
+    transition: all 600ms ease-in-out;
+  }
+
+  .carousel-slider-element {
+    width: calc(100% / 5);
+    height: 320px;
+    flex-shrink: 0;
+    transform: none;
+    border-radius: 16px;
+  }
+
+  .carousel-slider-element:not(:first-child) {
+    margin-left: 0;
+  }
+
+  .carousel-container input[value="one"]:checked ~ .carousel-slider {
+    transform: translateX(0);
+  }
+
+  .carousel-container input[value="two"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5));
+  }
+
+  .carousel-container input[value="three"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5 * 2));
+  }
+
+  .carousel-container input[value="four"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5 * 3));
+  }
+
+  .carousel-container input[value="five"]:checked ~ .carousel-slider {
+    transform: translateX(calc(-100% / 5 * 4));
+  }
+  .carousel-container {
+    position: relative;
+    width: 100%;
+    height: 320px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    overflow: hidden;
+  }
+  .carousel-container input {
+    z-index: 2;
+    margin-bottom: 12px;
+  }
+
+  .carousel-slider {
+    z-index: 1;
+
+    width: 500%;
+    height: 320px;
+
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 0;
+
+    transition: all 600ms ease-in-out;
+  }
+  .carousel-slider-subtext p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .tips-section p,
+  .tips-list {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .tips-outer {
+    width: 100%;
+  }
+
+  .tips-box {
+    width: 100%;
+    margin-left: 0;
+    padding: 32px 24px;
+    box-sizing: border-box;
+  }
+
+  .tips-box ol {
+    margin: 0;
+    padding-left: 24px;
+  }
+
+  .tips-box li {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .pro-tipps-badge {
+    width: 160px;
+    height: 52px;
+    font-size: 20px;
+  }
+
+  .pro-tipps-badge svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .content-outro p {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-top: 32px;
+  }
+
+  .follow-me {
+    width: 100%;
+  }
+
+  .follow-me p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .footer-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 32px 16px;
+  }
+
+  .footer-left {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .footer-nav {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .footer-right {
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .footer {
+    height: auto;
+  }
+}
