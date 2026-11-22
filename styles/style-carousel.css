@@ -3,10 +3,7 @@
   height: 128px;
   display: flex;
   align-items: center;
-  justify-content: flex-start;
-  flex-direction: row;
-  padding: 0px 146px;
-
+  padding: 0 146px;
   position: fixed;
   top: 0;
   left: 0;
@@ -60,7 +57,7 @@
   margin-top: 128px; /* Höhe des Headers ausgleichen */
   margin-left: auto;
   margin-right: auto;
-  padding: 0 20px; /* falls du auf kleineren Screens noch etwas Innenabstand willst - comment löschen */
+  padding: 0 20px;
   padding-top: 80px; /* Innenpadding laut Figma */
 }
 
@@ -146,8 +143,8 @@
   border-radius: 50%;
   width: 120px;
   height: 120px;
-  object-fit: cover; /* nochmal in Kevins Videos checken  */
-  object-position: 70% 25%; /* nochmal in Kevins Videos checken  */
+  object-fit: cover;
+  object-position: 70% 25%;
 }
 
 .author-name-block {
@@ -157,7 +154,6 @@
 }
 
 .content-section.carousel {
-  /* verstehen, wie das mit Elementen mit beiden Klassen ist  */
   width: 1100px;
   display: flex;
   flex-direction: column;
@@ -167,12 +163,7 @@
 }
 
 .carousel-slider {
-  width: 500%;
-  height: 320px;
-  overflow: hidden;
-  transition: all 600ms ease-in-out;
   display: flex;
-  flex-direction: row;
   height: 440px;
   width: max-content;
   margin-left: auto;
@@ -180,7 +171,6 @@
 }
 
 .carousel-slider-element {
-  z-index: 1;
   width: 260px;
   height: 440px;
   object-fit: cover;
@@ -203,14 +193,36 @@
   margin-left: -50px;
 }
 
-.carousel-slider-element:hover {
-  z-index: 2;
-  transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.5)
-    scaleY(1.2);
+.carousel-slider-element:nth-child(1) {
+  z-index: 5;
 }
 
-.carousel-slider-element:hover ~ .carousel-slider-element {
-  transform: perspective(250px) rotateY(-20deg) translateX(20px);
+.carousel-slider-element:nth-child(2) {
+  z-index: 4;
+}
+
+.carousel-slider-element:nth-child(3) {
+  z-index: 3;
+}
+
+.carousel-slider-element:nth-child(4) {
+  z-index: 2;
+}
+
+.carousel-slider-element:nth-child(5) {
+  z-index: 1;
+}
+
+@media (min-width: 769px) {
+  .carousel-slider-element:hover {
+    z-index: 10;
+    transform: perspective(250px) rotateY(0deg) translateX(0px) scaleX(1.5)
+      scaleY(1.2);
+  }
+
+  .carousel-slider-element:hover ~ .carousel-slider-element {
+    transform: perspective(250px) rotateY(-20deg) translateX(20px);
+  }
 }
 
 .carousel-slider-subtext {
@@ -218,7 +230,7 @@
   color: var(--color-text);
 }
 
-.carousel-radio-buttons {
+.carousel-container input[type="radio"] {
   display: none;
 }
 
@@ -237,14 +249,14 @@
 }
 
 .tips-outer {
-  position: relative; /* Bezugsrahmen fürs Badge (position: absolute) - sonst würde sich das Badge auf die ganze Seite statt auf diese Box beziehen */
+  position: relative; /* Bezugspunkt für das absolut positionierte Badge */
   width: 1130px;
 }
 
 .tips-box {
   margin-top: 60px; /* Platz schaffen oben für das Badge */
   margin-left: 50px; /* Platz schaffen links für das Badge */
-  width: 1100px; /* eventuell Restbreite automatisch berechnen lassen? DA fragen... */
+  width: 1100px;
   background-color: var(--color-author-protipps);
   font-size: 24px;
   color: var(--color-text);
@@ -264,17 +276,16 @@
   font-weight: 700;
   color: var(--color-accent);
   transform: rotate(-13.67deg);
-  /* ... restliche Styles checken */
 
-  display: flex; /* NEU anders auskommentieren*/
-  align-items: center; /* NEU: zentriert Icon+Text vertikal anders auskommentieren*/
-  justify-content: center; /* NEU: zentriert Icon+Text horizontal in der Box anders auskommentieren */
-  gap: 8px; /* NEU: Abstand zwischen Icon und Text anders auskommentieren*/
-  padding: 0 12px; /* etwas Innenabstand, damit nichts am Rand klebt anders auskommentieren*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px;
 }
 
 .pro-tipps-badge svg {
-  display: block; /* entfernt das textartige Baseline-Verhalten von SVGs - anders auskommentieren */
+  display: block;
 }
 
 .content-outro {
@@ -302,7 +313,6 @@
   position: absolute;
   top: 60px; /* Augenmaß */
   left: 0;
-  transform: rotate(0deg); /* Drehwinkel */
   color: var(--color-accent);
 }
 
@@ -316,7 +326,6 @@
   font-weight: 600;
   border-radius: 40px;
   border: none;
-  box-shadow: none;
   background-color: var(--color-primary);
   color: var(--color-accent);
   font-size: 24px;
@@ -389,10 +398,6 @@
     gap: 40px;
   }
 
-  .headline-row {
-    flex-direction: column;
-  }
-
   .content-section h2 {
     font-size: 32px;
   }
@@ -424,12 +429,6 @@
     width: 100%;
   }
 
-  /*.carousel-radio-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-  }*/
-
   .content-section.carousel {
     width: 100%;
     gap: 24px;
@@ -439,78 +438,84 @@
     font-size: 18px;
   }
 
-  .carousel-slider {
-    width: 100%;
-    height: 320px;
-    overflow: hidden;
-
-    position: absolute;
-    display: flex;
-    top: 0;
-    left: 0;
-
-    transition: all 600ms ease-in-out;
-  }
-
   .carousel-slider-element {
-    width: calc(100% / 5);
-    height: 320px;
+    width: 200px;
+    height: 300px;
     flex-shrink: 0;
     transform: none;
-    border-radius: 16px;
+    border-radius: 24px;
   }
 
   .carousel-slider-element:not(:first-child) {
     margin-left: 0;
+    transform: perspective(400px) rotateY(-30deg) scale(0.8);
+    transform-origin: left center;
   }
 
   .carousel-container input[value="one"]:checked ~ .carousel-slider {
-    transform: translateX(0);
+    left: 0;
   }
 
   .carousel-container input[value="two"]:checked ~ .carousel-slider {
-    transform: translateX(calc(-100% / 5));
+    left: calc(-70% - 12px);
   }
 
   .carousel-container input[value="three"]:checked ~ .carousel-slider {
-    transform: translateX(calc(-100% / 5 * 2));
+    left: calc(-140% - 24px);
   }
 
   .carousel-container input[value="four"]:checked ~ .carousel-slider {
-    transform: translateX(calc(-100% / 5 * 3));
+    left: calc(-210% - 36px);
   }
 
   .carousel-container input[value="five"]:checked ~ .carousel-slider {
-    transform: translateX(calc(-100% / 5 * 4));
+    left: calc(-280% - 48px);
+  }
+  .carousel-container
+    input[value="two"]:checked
+    ~ .carousel-slider
+    .carousel-slider-element:nth-child(2),
+  .carousel-container
+    input[value="three"]:checked
+    ~ .carousel-slider
+    .carousel-slider-element:nth-child(3),
+  .carousel-container
+    input[value="four"]:checked
+    ~ .carousel-slider
+    .carousel-slider-element:nth-child(4),
+  .carousel-container
+    input[value="five"]:checked
+    ~ .carousel-slider
+    .carousel-slider-element:nth-child(5) {
+    transform: none;
   }
   .carousel-container {
     position: relative;
     width: 100%;
-    height: 320px;
+    height: 400px;
 
     display: flex;
     justify-content: center;
     align-items: flex-end;
 
     overflow: hidden;
-  }
-  .carousel-container input {
-    z-index: 2;
-    margin-bottom: 12px;
+    padding-left: 24px;
+    box-sizing: border-box;
   }
 
   .carousel-slider {
     z-index: 1;
-
     width: 500%;
-    height: 320px;
+    height: 400px;
+    gap: 12px;
 
     position: absolute;
-    display: flex;
     top: 0;
     left: 0;
+    overflow: hidden;
 
-    transition: all 600ms ease-in-out;
+    transition: left 600ms ease-in-out;
+    transform: translateX(72px);
   }
   .carousel-slider-subtext p {
     font-size: 16px;
@@ -569,7 +574,6 @@
     width: 100%;
     font-size: 18px;
     line-height: 1.4;
-    text-align: center;
   }
 
   .footer-container {
@@ -588,7 +592,6 @@
   }
 
   .footer-nav {
-    flex-direction: row;
     align-items: center;
     gap: 20px;
   }
@@ -601,5 +604,52 @@
 
   .footer {
     height: auto;
+  }
+
+  .carousel-navigation {
+    position: absolute;
+    top: 330px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    z-index: 10;
+  }
+
+  .carousel-navigation label {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #b7d8cb;
+    cursor: pointer;
+    transition: all 300ms ease;
+  }
+
+  .carousel-container
+    input[value="one"]:checked
+    ~ .carousel-navigation
+    label[for="slide-1"],
+  .carousel-container
+    input[value="two"]:checked
+    ~ .carousel-navigation
+    label[for="slide-2"],
+  .carousel-container
+    input[value="three"]:checked
+    ~ .carousel-navigation
+    label[for="slide-3"],
+  .carousel-container
+    input[value="four"]:checked
+    ~ .carousel-navigation
+    label[for="slide-4"],
+  .carousel-container
+    input[value="five"]:checked
+    ~ .carousel-navigation
+    label[for="slide-5"] {
+    width: 24px;
+    border-radius: 8px;
+    background-color: #276749;
   }
 }

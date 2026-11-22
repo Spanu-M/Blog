@@ -10,4 +10,7 @@
 
   /* Content-Hintergrund*/
   --color-background: #ffffff;
+
+  /* Autorenbox- und Protipps-Hintergrundfarbe */
+  --color-author-protipps: #e6faf3;
 }
