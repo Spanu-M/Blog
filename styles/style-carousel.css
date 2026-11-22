@@ -12,7 +12,7 @@
   background-color: var(--color-primary);
 }
 
-.header > img {
+.header img {
   width: 90px;
 }
 
@@ -311,9 +311,10 @@
 
 .arrow {
   position: absolute;
-  top: 60px; /* Augenmaß */
+  top: 60px;
   left: 0;
-  color: var(--color-accent);
+  width: 125px;
+  height: 78px;
 }
 
 .share-button {
