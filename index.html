@@ -1,263 +1,292 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blog</title>
-    <link rel="icon" type="image/x-icon" href="./assets/icons/favicon.png">
+    <link rel="icon" type="image/x-icon" href="./assets/icons/favicon.png" />
 
-    <link rel="stylesheet" href="./styles/standard.css">
-    <link rel="stylesheet" href="./styles/colors.css">
-    <link rel="stylesheet" href="./styles/fonts.css">
-    <link rel="stylesheet" href="./styles/style-home.css">
-    <link rel="stylesheet" href="./styles/slider-a.css">
-    <link rel="stylesheet" href="./styles/faq.css">
-    <link rel="stylesheet" href="./styles/contact.css">
-    
+    <link rel="stylesheet" href="./styles/standard.css" />
+    <link rel="stylesheet" href="./styles/colors.css" />
+    <link rel="stylesheet" href="./styles/fonts.css" />
+    <link rel="stylesheet" href="./styles/style-home.css" />
+    <link rel="stylesheet" href="./styles/slider-a.css" />
+    <link rel="stylesheet" href="./styles/faq.css" />
+    <link rel="stylesheet" href="./styles/contact.css" />
+  </head>
 
-</head>
-
-<body>
-
+  <body>
     <header class="header">
-        <div class="header-container">
-            <img src="./assets/icons/Blogicon.png" alt="Blog-Logo">
-            <nav class="nav-bar">
-                <ul>
-                    <li>
-                        <a href="#highlights">Highlights</a>
-                    </li>
-                    <li>
-                        <a href="unterseite.html">Mein Blog</a>
-                    </li>
-                    <li>
-                        <a href="#faq">FAQ</a>
-                    </li>
-                    <li>
-                        <a href="#kontakt">Schreib uns</a>
-                    </li>
-                </ul>
-            </nav>
-        </div>
+      <div class="header-container">
+        <img src="./assets/icons/Blogicon.png" alt="Blog-Logo" />
+        <nav class="nav-bar">
+          <ul>
+            <li>
+              <a href="#highlights">Highlights</a>
+            </li>
+            <li>
+              <a href="carousel.html">Mein Blog</a>
+            </li>
+            <li>
+              <a href="#faq">FAQ</a>
+            </li>
+            <li>
+              <a href="#kontakt">Schreib uns</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-   <section class="landing-section">
-    <div class="landing-container">
-        
-        <img class="gelbe-welle" src="./assets/img/Vector 16.png" alt="Welle">
-        
+    <section class="landing-section">
+      <div class="landing-container">
+        <img class="gelbe-welle" src="./assets/img/Vector 16.png" alt="Welle" />
+
         <div class="landing-info">
-            <h1>Sardinien</h1>
-            <p>Die Karibik Europas erleben.</p>
+          <h1>Sardinien</h1>
+          <p>Die Karibik Europas erleben.</p>
         </div>
-     
-    </div>
-</section>
-
-
-
-
+      </div>
+    </section>
 
     <main class="highlights-content">
-        <section id="highlights" class="content">
-            <img src="./assets/icons/rocket_launch.png" alt="">
-            <h2>Highlights</h2>
-
-        </section>
-        <article>Von den smaragdgrünen Buchten und puderweißen Sandstränden bis hin zu
-            den wilden, geschichtsträchtigen Berglandschaften
-            im Herzen der Insel Sardinien bietet eine ganz eigene, faszinierende Art
-            , die Magie des Mittelmeers zu entdecken.
-        </article>
-
+      <section id="highlights" class="content">
+        <img src="./assets/icons/rocket_launch.png" alt="" />
+        <h2>Highlights</h2>
+      </section>
+      <article>
+        Von den smaragdgrünen Buchten und puderweißen Sandstränden bis hin zu
+        den wilden, geschichtsträchtigen Berglandschaften im Herzen der Insel
+        Sardinien bietet eine ganz eigene, faszinierende Art , die Magie des
+        Mittelmeers zu entdecken.
+      </article>
     </main>
 
     <section class="slider_a">
+      <input type="radio" name="slider" id="slide1" value="one" checked />
+      <input type="radio" name="slider" id="slide2" value="two" />
+      <input type="radio" name="slider" id="slide3" value="three" />
+      <input type="radio" name="slider" id="slide4" value="four" />
 
-        <input type="radio" name="slider" id="slide1" value="one" checked>
-        <input type="radio" name="slider" id="slide2" value="two">
-        <input type="radio" name="slider" id="slide3" value="three">
-        <input type="radio" name="slider" id="slide4" value="four">
+      <div class="slider-dots">
+        <label for="slide1" class="dot dot1"></label>
+        <label for="slide2" class="dot dot2"></label>
+        <label for="slide3" class="dot dot3"></label>
+        <label for="slide4" class="dot dot4"></label>
+      </div>
 
+      <div class="slider_a_wrapper">
+        <div class="slider_a_element element_one">
+          <img src="./assets/img/bild1_slider.jpg" alt="felsiger Strand" />
 
-        <div class="slider-dots">
-            <label for="slide1" class="dot dot1"></label>
-            <label for="slide2" class="dot dot2"></label>
-            <label for="slide3" class="dot dot3"></label>
-            <label for="slide4" class="dot dot4"></label>
+          <a href="unterseite.html" class="blur-box-link">
+            <div class="blur-box">
+              <h3>Sardiniens wilde Schönheit</h3>
+              <p>
+                Von puderweichen Stränden bis zu wilden Granitfelsen, die von
+                türkisfarbenen Wellen umspült werden.
+              </p>
+            </div>
+          </a>
         </div>
 
-
-        <div class="slider_a_wrapper">
-
-
-            <div class="slider_a_element element_one">
-                <img src="./assets/img/bild1_slider.jpg" alt="felsiger Strand">
-
-                <a href="unterseite.html" class="blur-box-link">
-                    <div class="blur-box">
-                        <h3>Sardiniens wilde Schönheit</h3>
-                        <p>Von puderweichen Stränden bis zu wilden Granitfelsen, die von türkisfarbenen Wellen umspült
-                            werden.</p>
-                    </div>
-                </a>
-            </div>
-
-
-
-            <div class="slider_a_element element_two">
-                <img src="./assets/img/Bild2_slider.jpg" alt="Frau am Strand">
-                <div class="blur-box">
-                    <h3>Inselurlaub pur</h3>
-                    <p>Verliere dich im ewigen Rauschen des smaragdgrünen Mittelmeers.</p>
-                </div>
-            </div>
-
-
-            <div class="slider_a_element element_three">
-                <img src="./assets/img/Bild3_slider.jpg" alt="Boot im Meer">
-                <div class="blur-box">
-                    <h3>Kristallklares Sardinien</h3>
-                    <p>Erlebe pure Freiheit auf dem schimmernden Meer.</p>
-                </div>
-            </div>
-
-
-            <div class="slider_a_element element_four">
-                <img src="./assets/img/Bild4_slider.jpg" alt="Landschaftsbild mit Olivenbaum">
-                <div class="blur-box">
-                    <h3>Endlose Horizonte</h3>
-                    <p>Genieße den weiten Blick über die wilde, unberührte Küste.</p>
-                </div>
-            </div>
-
+        <div class="slider_a_element element_two">
+          <img src="./assets/img/Bild2_slider.jpg" alt="Frau am Strand" />
+          <div class="blur-box">
+            <h3>Inselurlaub pur</h3>
+            <p>
+              Verliere dich im ewigen Rauschen des smaragdgrünen Mittelmeers.
+            </p>
+          </div>
         </div>
+
+        <div class="slider_a_element element_three">
+          <img src="./assets/img/Bild3_slider.jpg" alt="Boot im Meer" />
+          <div class="blur-box">
+            <h3>Kristallklares Sardinien</h3>
+            <p>Erlebe pure Freiheit auf dem schimmernden Meer.</p>
+          </div>
+        </div>
+
+        <div class="slider_a_element element_four">
+          <img
+            src="./assets/img/Bild4_slider.jpg"
+            alt="Landschaftsbild mit Olivenbaum"
+          />
+          <div class="blur-box">
+            <h3>Endlose Horizonte</h3>
+            <p>Genieße den weiten Blick über die wilde, unberührte Küste.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="faq" class="faq-section">
-        <div class="faq-header">
-            <img src="./assets/icons/live_help.png" alt="Fragenzeichen">
-            <h2>FAQ</h2>
+      <div class="faq-header">
+        <img src="./assets/icons/live_help.png" alt="Fragenzeichen" />
+        <h2>FAQ</h2>
+      </div>
+
+      <details class="faq-item">
+        <summary>
+          Welche Strände auf Sardinien muss man unbedingt gesehen haben?
+        </summary>
+        <div class="faq-panel">
+          <p>
+            Die schönsten Strände liegen an der berühmten Costa Smeralda und im
+            Golf von Orosei. Orte wie Cala Goloritzé, Spiaggia La Pelosa mit
+            ihrem glasklaren, türkisfarbenen Wasser oder die Traumbuchten des
+            La-Maddalena-Archipels fühlen sich an wie die Karibik Europas und
+            sind absolute Pflichtausflüge.
+          </p>
         </div>
+      </details>
 
-        <details class="faq-item">
-            <summary>Welche Strände auf Sardinien muss man unbedingt gesehen haben?</summary>
-            <div class="faq-panel">
-                <p>Die schönsten Strände liegen an der berühmten Costa Smeralda und im Golf von Orosei. Orte wie Cala
-                    Goloritzé, Spiaggia La Pelosa mit ihrem glasklaren, türkisfarbenen Wasser oder die Traumbuchten des
-                    La-Maddalena-Archipels fühlen sich an wie die Karibik Europas und sind absolute Pflichtausflüge.</p>
-            </div>
-        </details>
+      <details class="faq-item">
+        <summary>
+          Wann ist die beste Reisezeit für einen Roadtrip auf der Insel?
+        </summary>
+        <div class="faq-panel">
+          <p>
+            Die idealen Monate für einen Urlaub sind Mai bis Juni sowie
+            September bis Oktober. In dieser Zeit ist das Wetter angenehm warm,
+            die Strände sind nicht überlaufen und die Preise für Mietwagen und
+            Unterkünfte sind deutlich günstiger als in der heißen Hauptsaison im
+            Juli und August.
+          </p>
+        </div>
+      </details>
 
+      <details class="faq-item">
+        <summary>
+          Sollte man eher den Norden oder den Süden von Sardinien wählen?
+        </summary>
+        <div class="faq-panel">
+          <p>
+            Der Norden ist perfekt für Erstbesucher, die exklusive Küsten, das
+            Maddalena-Archipel und spektakuläre Felslandschaften suchen. Der
+            Süden hingegen ist wilder, authentischer und bietet neben endlosen
+            Sandstränden wie in Costa Rei auch die lebendige Inselhauptstadt
+            Cagliari mit viel Kultur und Historie.
+          </p>
+        </div>
+      </details>
 
-        <details class="faq-item">
-            <summary>Wann ist die beste Reisezeit für einen Roadtrip auf der Insel?</summary>
-            <div class="faq-panel">
-                <p>Die idealen Monate für einen Urlaub sind Mai bis Juni sowie September bis Oktober. In dieser Zeit ist
-                    das Wetter angenehm warm, die Strände sind nicht überlaufen und die Preise für Mietwagen und
-                    Unterkünfte sind deutlich günstiger als in der heißen Hauptsaison im Juli und August.</p>
-            </div>
-        </details>
-
-
-        <details class="faq-item">
-            <summary>Sollte man eher den Norden oder den Süden von Sardinien wählen?</summary>
-            <div class="faq-panel">
-                <p>Der Norden ist perfekt für Erstbesucher, die exklusive Küsten, das Maddalena-Archipel und
-                    spektakuläre Felslandschaften suchen. Der Süden hingegen ist wilder, authentischer und bietet neben
-                    endlosen Sandstränden wie in Costa Rei auch die lebendige Inselhauptstadt Cagliari mit viel Kultur
-                    und Historie.</p>
-            </div>
-        </details>
-
-
-        <details class="faq-item">
-            <summary>Benötigt man zwingend einen Mietwagen vor Ort?</summary>
-            <div class="faq-panel">
-                <p>Ja, ein Auto ist absolut empfehlenswert. Zwar sind größere Städte gut vernetzt, aber die
-                    spektakulärsten Buchten, versteckten Bergdörfer und Naturpfade im Landesinneren sind mit
-                    öffentlichen Verkehrsmitteln kaum oder gar nicht zu erreichen. Ein Mietwagen bietet dir die nötige
-                    Flexibilität.</p>
-            </div>
-        </details>
+      <details class="faq-item">
+        <summary>Benötigt man zwingend einen Mietwagen vor Ort?</summary>
+        <div class="faq-panel">
+          <p>
+            Ja, ein Auto ist absolut empfehlenswert. Zwar sind größere Städte
+            gut vernetzt, aber die spektakulärsten Buchten, versteckten
+            Bergdörfer und Naturpfade im Landesinneren sind mit öffentlichen
+            Verkehrsmitteln kaum oder gar nicht zu erreichen. Ein Mietwagen
+            bietet dir die nötige Flexibilität.
+          </p>
+        </div>
+      </details>
     </section>
 
     <section class="contact-section">
-        <div id="kontakt" class="contact-header">
-            <img src="./assets/icons/person_pin.png" alt="Icon Person">
-            <h2>Kontaktformular</h2>
+      <div id="kontakt" class="contact-header">
+        <img src="./assets/icons/person_pin.png" alt="Icon Person" />
+        <h2>Kontaktformular</h2>
+      </div>
+
+      <p class="contact-subtitle">
+        Hast du eine Frage oder eine Idee für eine Zusammenarbeit?<br />
+        Melde dich einfach ich würde mich freuen, von dir zu hören.
+      </p>
+
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="input-group">
+            <label for="name">Wie heißt du?</label>
+            <input type="text" id="name" />
+          </div>
+          <div class="input-group">
+            <label for="email">Wie lautet deine E-Mail-Adresse?</label>
+            <input type="email" id="email" />
+          </div>
         </div>
 
-        <p class="contact-subtitle">Hast du eine Frage oder eine Idee für eine Zusammenarbeit?<br>
-            Melde dich einfach ich würde mich freuen, von dir zu hören.</p>
-
-        <div class="contact-form">
-
-            <div class="form-row">
-                <div class="input-group">
-                    <label for="name">Wie heißt du?</label>
-                    <input type="text" id="name">
-                </div>
-                <div class="input-group">
-                    <label for="email">Wie lautet deine E-Mail-Adresse?</label>
-                    <input type="email" id="email">
-                </div>
-            </div>
-
-            <div class="input-group full-width">
-                <label for="nachricht">Wie kann ich dir helfen?</label>
-                <input type="text" id="nachricht">
-            </div>
-
-            <div class="privacy-row">
-                <input type="checkbox" id="datenschutz">
-                <label for="datenschutz">Ich habe die
-                    <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>
-                    gelesen und stimme der
-                    Verarbeitung meiner Daten wie beschrieben zu.</label>
-            </div>
-
-            <div class="button-wrapper">
-                <span class="send-btn-mock">Senden</span>
-            </div>
-
+        <div class="input-group full-width">
+          <label for="nachricht">Wie kann ich dir helfen?</label>
+          <input type="text" id="nachricht" />
         </div>
+
+        <div class="privacy-row">
+          <input type="checkbox" id="datenschutz" />
+          <label for="datenschutz"
+            >Ich habe die
+            <a href="datenschutz.html" target="_blank" rel="noopener"
+              >Datenschutzerklärung</a
+            >
+            gelesen und stimme der Verarbeitung meiner Daten wie beschrieben
+            zu.</label
+          >
+        </div>
+
+        <div class="button-wrapper">
+          <span class="send-btn-mock">Senden</span>
+        </div>
+      </div>
     </section>
 
     <footer class="footer">
-        <div class="footer-container">
-
-            <div class="footer-left">
-                <span class="copyright">&copy; Der Reiseblog 2026</span>
-                <nav class="footer-nav">
-                    <a href="./impressum.html" target="_blank">Impressum</a>
-                    <a href="./cookies.html" target="_blank">Cookie-Einstellungen</a>
-                </nav>
-            </div>
-
-            <div class="footer-right">
-
-                <a href="https://tiktok.com" target="_blank">
-                    <img class="footer-icon" src="./assets/icons/Tiktok_icon 1.png" alt="Icon-TikTok">
-                </a>
-                <a href="https://youtube.com" target="_blank">
-                    <img class="footer-icon-youtube" src="./assets/icons/youtube.png" alt="Icon-YouTube">
-                </a>
-                <a href="https://facebook.com" target="_blank">
-                    <img class="footer-icon" src="./assets/icons/facebook.png" alt="Icon-Facebook">
-                </a>
-                <a href="https://instagram.com" target="_blank">
-                    <img class="footer-icon" src="./assets/icons/Instagram_logo_2016 1.png" alt="Icon-Instagram">
-                </a>
-            </div>
-
-
+      <div class="footer-container">
+        <div class="footer-left">
+          <span class="copyright">&copy; Der Reiseblog 2026</span>
+          <nav class="footer-nav">
+            <a href="./impressum.html" target="_blank">Impressum</a>
+            <a href="./cookies.html" target="_blank">Cookie-Einstellungen</a>
+          </nav>
         </div>
+
+        <div class="footer-right">
+          <a href="https://tiktok.com" target="_blank">
+            <img
+              class="footer-icon"
+              src="./assets/icons/Tiktok_icon 1.png"
+              alt="Icon-TikTok"
+            />
+          </a>
+          <a href="https://youtube.com" target="_blank">
+            <img
+              class="footer-icon-youtube"
+              src="./assets/icons/youtube.png"
+              alt="Icon-YouTube"
+            />
+          </a>
+          <a href="https://facebook.com" target="_blank">
+            <img
+              class="footer-icon"
+              src="./assets/icons/facebook.png"
+              alt="Icon-Facebook"
+            />
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <img
+              class="footer-icon"
+              src="./assets/icons/Instagram_logo_2016 1.png"
+              alt="Icon-Instagram"
+            />
+          </a>
+        </div>
+      </div>
     </footer>
-
-
-
-</body>
-
+    <nav class="mobile-menu">
+      <a href="index.html">
+        <img src="./assets/icons/home.svg" alt="Startseite" />
+      </a>
+      <a href="index.html#highlights">
+        <img src="./assets/icons/rocket_launch.svg" alt="Highlights" />
+      </a>
+      <a href="index.html#faq">
+        <img src="./assets/icons/live_help.svg" alt="FAQ" />
+      </a>
+      <a href="index.html#kontakt">
+        <img src="./assets/icons/person_pin.svg" alt="Schreib uns" />
+      </a>
+    </nav>
+  </body>
 </html>
