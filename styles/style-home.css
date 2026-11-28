@@ -186,6 +186,25 @@
   height: 44px;
 }
 
+@media (max-width: 1200px) {
+  .header-container {
+    gap: 30px;
+  }
+
+  .header img {
+    margin-left: 24px;
+  }
+
+  .nav-bar ul {
+    gap: 24px;
+    padding-left: 0;
+  }
+
+  .nav-bar a {
+    font-size: 1.25rem;
+  }
+}
+
 @media (max-width: 768px) {
   .header {
     height: 80px;
