@@ -166,8 +166,7 @@
   display: flex;
   height: 440px;
   width: max-content;
-  margin-left: auto;
-  margin-right: auto;
+  margin-inline: auto;
 }
 
 .carousel-slider-element {
@@ -185,7 +184,6 @@
     -9px 5px 20px rgba(3, 7, 18, 0.25);
 
   transform: perspective(500px) rotateY(12deg) translateX(-10px);
-  transform-origin: 50% 50%;
   transition: all 200ms ease-in-out;
 }
 
@@ -386,6 +384,75 @@
   height: 44px;
 }
 
+/* TABLET VERSION */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .header {
+    padding: 0 24px;
+  }
+
+  .nav-bar ul {
+    gap: 12px;
+  }
+
+  .nav-bar a {
+    padding: 8px 12px;
+    font-size: 1.25rem;
+  }
+  .content-section h2 {
+    font-size: 48px;
+  }
+
+  .content-section h3 {
+    font-size: 28px;
+  }
+
+  .headline-row-content-text {
+    font-size: 24px;
+  }
+
+  .headline-row {
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .content-section.carousel {
+    width: 100%;
+  }
+
+  .carousel-slider {
+    height: 300px;
+  }
+
+  .carousel-slider-element {
+    width: 160px;
+    height: 300px;
+  }
+
+  .carousel-slider-element:not(:first-child) {
+    margin-left: -30px;
+  }
+  .tips-outer {
+    width: 100%;
+  }
+
+  .tips-box {
+    width: calc(100% - 50px);
+  }
+  .footer-container {
+    padding: 0 24px;
+    gap: 24px;
+  }
+
+  .footer-left {
+    gap: 24px;
+    font-size: 16px;
+  }
+
+  .footer-nav {
+    gap: 24px;
+  }
+}
+
 /* MOBILE VERSION */
 @media (max-width: 768px) {
   .nav-bar {
@@ -458,19 +525,19 @@
   }
 
   .carousel-container input[value="two"]:checked ~ .carousel-slider {
-    left: calc(-70% - 12px);
+    left: -212px;
   }
 
   .carousel-container input[value="three"]:checked ~ .carousel-slider {
-    left: calc(-140% - 24px);
+    left: -424px;
   }
 
   .carousel-container input[value="four"]:checked ~ .carousel-slider {
-    left: calc(-210% - 36px);
+    left: -636px;
   }
 
   .carousel-container input[value="five"]:checked ~ .carousel-slider {
-    left: calc(-280% - 48px);
+    left: -848px;
   }
   .carousel-container
     input[value="two"]:checked
@@ -516,7 +583,8 @@
     overflow: hidden;
 
     transition: left 600ms ease-in-out;
-    transform: translateX(72px);
+    /* Bild mittig ausrichten: halbe Containerbreite minus halbe Bildbreite */
+    transform: translateX(calc(10% - 100px));
   }
   .carousel-slider-subtext p {
     font-size: 16px;
