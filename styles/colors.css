@@ -1,16 +1,16 @@
 :root {
   /* Header & Footer */
-  --color-primary: aquamarine;
+  --color-primary: #4ea487;
 
   /* Akzentfarbe (Hero-Bereich, Buttons, Hervorhebungen) */
-  --color-accent: #d9a441;
+  --color-accent: #f1c953;
 
   /* Fließtext-Farbe */
-  --color-text: #3e2c1c;
+  --color-text: #54370d;
 
-  /* Content-Hintergrund*/
+  /* Content-Hintergrund */
   --color-background: #ffffff;
 
   /* Autorenbox- und Protipps-Hintergrundfarbe */
-  --color-author-protipps: #e6faf3;
+  --color-author-protipps: rgba(78, 164, 135, 0.2);
 }

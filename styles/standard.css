@@ -23,7 +23,7 @@ html {
     left: 0;
     width: 100%;
     height: 70px;
-    background-color: #f1c953;
+    background-color: var(--color-accent);
     z-index: 1000;
   }
 
