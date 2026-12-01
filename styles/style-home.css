@@ -17,7 +17,7 @@
 
 .header img {
   width: 90px;
-  margin-left: 146px;
+  margin-left: 10%;
 }
 
 .nav-bar {
@@ -32,13 +32,11 @@
 
 .nav-bar a {
   text-decoration: none;
-  color: var(--color-background);
+  color: #f8f5eb;
+  font-family: "Arima", sans-serif;
   font-size: 1.5rem;
-  font-weight: 600;
-}
-
-.nav-bar a:visited {
-  color: var(--color-accent);
+  font-weight: 700;
+  line-height: 0.8;
 }
 
 .nav-bar a:hover {
@@ -71,8 +69,8 @@
   position: absolute;
   top: 0;
   left: 0;
-  height: 105%;
-  width: auto;
+  height: 100%;
+  width: 56%;
   z-index: 1;
 }
 
@@ -97,7 +95,7 @@
   font-size: 28px;
   line-height: 1.5;
   color: var(--color-text);
-  max-width: 30ch;
+  max-width: 18ch;
 }
 
 .content {
@@ -110,8 +108,12 @@
   padding-bottom: 24px;
 
   color: var(--color-primary);
-  font-size: 2.25rem;
-  font-weight: 600;
+}
+
+.content h2 {
+  font-family: "Arima", sans-serif;
+  font-size: 52px;
+  font-weight: 700;
 }
 
 .content img {
@@ -124,6 +126,8 @@
   align-items: center;
   padding-bottom: 88px;
 
+  font-family: "Palanquin", sans-serif;
+  font-weight: 500;
   font-size: 1.5rem;
   max-width: 64ch;
   margin-left: auto;
@@ -154,7 +158,10 @@
   align-items: center;
   gap: 72px;
   color: var(--color-background);
+  font-family: "Palanquin", sans-serif;
   font-size: 18px;
+  font-weight: 400;
+  line-height: 1.2;
 }
 
 .footer-nav {
@@ -163,9 +170,12 @@
 }
 
 .footer-nav a {
-  color: var(--color-accent);
+  color: var(--color-background);
   text-decoration: none;
-  font-family: "Work Sans";
+  font-family: "Palanquin", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
 }
 
 .footer-right {
@@ -191,10 +201,6 @@
     gap: 30px;
   }
 
-  .header img {
-    margin-left: 24px;
-  }
-
   .nav-bar ul {
     gap: 24px;
     padding-left: 0;
@@ -202,6 +208,18 @@
 
   .nav-bar a {
     font-size: 1.25rem;
+  }
+
+  .gelbe-welle {
+    width: 75%;
+  }
+
+  .landing-info {
+    padding-left: 48px;
+  }
+
+  .landing-info p {
+    max-width: 16ch;
   }
 }
 
@@ -231,7 +249,7 @@
 
   .gelbe-welle {
     height: 65%;
-    width: 65%;
+    width: 90%;
     object-fit: fill;
   }
 
@@ -286,6 +304,9 @@
   .content {
     padding: 48px 16px 24px;
     gap: 12px;
+  }
+
+  .content h2 {
     font-size: 28px;
   }
 

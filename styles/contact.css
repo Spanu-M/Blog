@@ -113,10 +113,14 @@
 }
 
 .send-btn-mock {
-  font-size: 1.1rem;
-  color: var(--color-text);
+  font-family: "Arima", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  color: #737373;
   padding: 10px 40px;
-  border: 1px solid rgba(62, 44, 28, 0.5);
+  border: 1px solid rgba(84, 55, 13, 0.5);
   border-radius: 25px;
   cursor: pointer;
   background-color: var(--color-background);
@@ -179,7 +183,9 @@
     padding: 10px 40px;
   }
   .input-group label {
-    font-size: 18px;
-    font-weight: 400;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--color-text);
   }
 }

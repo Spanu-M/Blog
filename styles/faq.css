@@ -29,13 +29,11 @@
 
 .faq-item {
   background-color: var(--color-accent);
-  border-radius: 8px;
+  border-radius: 12px;
   overflow: hidden;
-  transition: background-color 3s ease-in-out;
 }
 
 .faq-item[open] {
-  background-color: var(--color-primary);
   padding-bottom: 15px;
 }
 
@@ -55,11 +53,17 @@
 }
 
 .faq-item summary::after {
-  content: "▼";
+  content: "";
+  width: 19px;
+  height: 11px;
+  background-image: url("../assets/icons/arrow_forward_ios.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  flex-shrink: 0;
 }
 
 .faq-item[open] summary::after {
-  content: "▲";
+  transform: rotate(180deg);
 }
 
 .faq-panel {
@@ -70,9 +74,9 @@
 }
 
 .faq-panel p {
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.5;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
   color: var(--color-text);
 }
 @media (max-width: 768px) {
@@ -93,10 +97,6 @@
 
   .faq-header h2 {
     font-size: 32px;
-  }
-
-  .faq-item {
-    border-radius: 12px;
   }
 
   .faq-item summary {
